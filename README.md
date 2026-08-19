@@ -23,11 +23,13 @@ That pattern held from a December 2024 IT strategy report, through a July 2025 e
 | | |
 |---|---|
 | Microsoft licences | 8 → 400 student + 10 faculty A3 (formal CSP quote) |
-| Helpdesk tickets | 7 (May 2025) → 40+ (Aug 2025, zero backlog) → 100+ (year-end) |
-| Fibre migration savings | R8,400/year, R44,400 over 5 years vs. incumbent provider |
+| Helpdesk tickets | 7 (May 2025) → 40+ (Aug 2025, zero backlog) → 100+\* (year-end) |
+| Fibre migration savings | R8,880/year, R44,400 over 5 years vs. incumbent provider |
 | On-site support logged | 120+ hours in a single term |
 | Strategic planning documents authored | 3 independent, dated, phased roadmaps |
 | Equipment write-off audit | 25 desktop towers, 20 keyboards, 7 mice, formally justified |
+
+*\*Ticket-ID evidence directly confirms numbering into the 50s; the 100+ figure is the year-end written report's own claim — see [IT Service Management](./03-it-service-management.md) for the full note.*
 
 ## Projects
 

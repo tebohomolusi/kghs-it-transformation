@@ -52,7 +52,7 @@ The existing ITEC contract meant some on-site network equipment was rented rathe
 | Monthly cost | R2,159 (incl. VAT) |
 | Speed | 200/200Mbps symmetrical |
 | Contract | 12 months (vs. 60-month alternative) |
-| Annual saving vs. Telkom Business | R8,400 |
+| Annual saving vs. Telkom Business | R8,880 |
 | 5-year saving vs. Telkom Business | R44,400 |
 | One-time internal network upgrade | ~R20,000 (proposed) |
 

@@ -2,7 +2,7 @@
 
 # Classroom & Education Technology
 
-**Type:** AV modernisation, digital learning, budget-constrained procurement | **Delivered:** March 2025 – December 2025
+**Type:** AV modernisation, digital learning, budget-constrained procurement | **Period:** March 2025 – December 2025
 
 ## Problem
 
